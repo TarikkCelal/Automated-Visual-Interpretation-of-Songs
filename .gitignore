@@ -1,0 +1,21 @@
+--- Python Basics ---
+
+pycache/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+
+--- Security (VERY IMPORTANT) ---
+
+.env
+config.py
+api_keys.txt
+secrets.json
+
+
+--- Virtual Environments (If you run locally) ---
+
+venv/
+env/
+.venv/
